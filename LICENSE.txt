@@ -1,0 +1,290 @@
+丁金炜开放许可协议
+DING JINWEI OPEN LICENSE
+（署名 · 非商业 · 商业使用另行协商 / Attribution · Non-Commercial · Commercial Use by Agreement）
+
+版本 Version 1.0
+生效日期 Effective Date: 2026-12-07
+著作权人 Copyright Holder: 丁金炜（Ding Jinwei）
+
+────────────────────────────────────────────────────────
+
+■ 说明 / Preamble
+
+本协议由著作权人丁金炜制定，适用于其以本协议声明发布的作品（包括但不限于源代码、文档、设计稿、图像、音视频、数据集及其组合，以下统称"本作品"）。
+
+本协议允许公众免费获取、使用、修改与再创作本作品，但要求：
+(1) 再创作（衍生）时必须署名原作者并致谢；
+(2) 任何商业性使用必须先取得著作权人同意。
+除上述条件外，本协议不限制使用者的使用场景与创作自由。
+
+This Licence is issued by the copyright holder, Ding Jinwei, and applies to works
+that he releases under this Licence (including but not limited to source code,
+documentation, design files, images, audio/video, datasets and combinations
+thereof, together the "Work").
+
+This Licence allows the public to obtain, use, modify and create derivative works
+from the Work free of charge, subject to two conditions:
+(1) derivative works must credit and acknowledge the original author;
+(2) any commercial use requires the prior consent of the copyright holder.
+Subject to these conditions, this Licence does not restrict the contexts in which
+the Work may be used, nor the freedom to create.
+
+■ 提示 / Notice
+
+本协议为著作权人自行制定的开放许可条款，允许免费获取与非商业使用，但含商业使用
+限制，因此不属于开放源代码促进会（OSI）定义下的"开源许可"，亦不属于自由软件
+基金会定义下的"自由软件许可"。发布者与使用者均应按"源码开放 / 可获取许可
+（source-available licence）"理解并标注。
+
+This Licence is a bespoke open-access licence granted by the copyright holder. It
+allows free access and non-commercial use but restricts commercial use, and is
+therefore neither an "open source licence" as defined by the Open Source
+Initiative (OSI) nor a "free software licence" as defined by the Free Software
+Foundation. Publishers and users should describe and label it as a
+"source-available licence".
+
+────────────────────────────────────────────────────────
+
+一、定义 / 1. Definitions
+
+1.1 "本作品"指著作权人依本协议发布的全部受著作权保护的内容。
+1.2 "衍生作品"指基于本作品全部或实质性部分进行修改、翻译、改编、重组、扩展、
+    与其他素材结合或其他演绎行为所形成的作品。仅将本作品原样转载、镜像或链接，
+    不构成衍生作品。
+1.3 "商业性使用"指以营利为目的或可获得直接、间接经济收益的使用，包括但不限于：
+    销售、出租、许可收费；以付费墙、订阅、广告、流量分成等方式变现；
+    作为收费产品或收费服务的组成部分；嵌入用于对外经营的产品或系统；
+    为企业内部经营性业务部署使用；以本作品为基础提供有偿技术支持或咨询。
+1.4 "著作权人"指丁金炜及其合法继承人、受让人。
+
+1.1 "Work" means all copyright-protected content released by the copyright holder
+    under this Licence.
+1.2 "Derivative Work" means any work created by modifying, translating, adapting,
+    re-arranging, extending, combining with other materials, or otherwise
+    transforming all or a substantial part of the Work. Reposting, mirroring or
+    linking the Work unmodified does not constitute a Derivative Work.
+1.3 "Commercial Use" means use for profit or for direct or indirect economic
+    benefit, including without limitation: sale, rental or paid licensing;
+    monetisation through paywalls, subscriptions, advertising or revenue sharing;
+    inclusion as part of a paid product or paid service; embedding in products or
+    systems operated for business purposes; deployment within a business for
+    revenue-generating operations; and provision of paid support or consulting
+    based on the Work.
+1.4 "Copyright Holder" means Ding Jinwei and his lawful heirs and assigns.
+
+二、授予的权利 / 2. Grant of Rights
+
+2.1 在遵守本协议全部条款（特别是第三条署名要求与第四条商业使用限制）的前提下，
+    著作权人授予任何自然人、法人或组织一项全球范围内、免费、非独占、不可转让的
+    许可，可以：
+    (a) 复制、下载、安装、运行本作品；
+    (b) 修改本作品并创作衍生作品（"二创"）；
+    (c) 以任何媒介分发、发布、公开传播本作品及衍生作品；
+    (d) 将上述权利再许可给下游使用者，但须向下游使用者一并提供本协议全文，
+        且不得附加与本协议相冲突的额外限制。
+
+2.2 上述许可不收取任何费用。
+
+2.1 Subject to full compliance with this Licence, in particular the attribution
+    requirement in Clause 3 and the commercial-use restriction in Clause 4, the
+    Copyright Holder grants to any natural person, legal entity or organisation a
+    worldwide, royalty-free, non-exclusive, non-transferable licence to:
+    (a) reproduce, download, install and run the Work;
+    (b) modify the Work and create Derivative Works;
+    (c) distribute, publish and publicly communicate the Work and Derivative
+        Works in any medium;
+    (d) sublicense the foregoing rights to downstream recipients, provided that
+        the full text of this Licence is passed on to them and no additional
+        restrictions conflicting with this Licence are imposed.
+
+2.2 No fee is charged for the above licence.
+
+三、署名与致谢要求（针对二次创作）/ 3. Attribution and Acknowledgement (Derivative Works)
+
+3.1 发布、分发或以其他方式向公众提供衍生作品时，必须以清晰、显著且不被隐藏的
+    方式标注以下全部内容：
+    (a) 原作者姓名："丁金炜（Ding Jinwei）"，或经著作权人书面确认的其他署名；
+    (b) 原创来源声明，例如："本作品基于丁金炜的原创作品《[作品名称]》创作"，
+        作品名称可省略，但作者姓名不可省略；
+    (c) 致谢表述，例如："感谢原作者丁金炜的创作与开放许可"；
+    (d) 本协议的名称与全文（或可稳定访问的官方链接）。
+
+3.2 标注位置应使接收者在使用或获取衍生作品时即可合理注意到，不得置于折叠内容、
+    深层目录、仅源码可见的注释或任何实质上不可见的处所。
+
+3.3 不得以任何方式暗示原作者对衍生作品作出背书、担保或参与创作，除非取得
+    著作权人书面同意。
+
+3.4 衍生作品可采用任何许可协议发布，但不得附加限制他人对原作品依本协议行使
+    权利的条款。
+
+3.1 When publishing, distributing or otherwise making a Derivative Work available
+    to the public, all of the following must be stated clearly, prominently and
+    without concealment:
+    (a) the original author's name: "丁金炜 (Ding Jinwei)", or another attribution
+        confirmed in writing by the Copyright Holder;
+    (b) a statement of original authorship, e.g. "This work is based on the
+        original work of Ding Jinwei", optionally with the title of the Work, but
+        the author's name may not be omitted;
+    (c) an acknowledgement, e.g. "With thanks to the original author Ding Jinwei
+        for the creation and the open licence";
+    (d) the name of this Licence and its full text (or a stable official link).
+
+3.2 The attribution must be placed where a recipient can reasonably notice it when
+    using or obtaining the Derivative Work, and must not be hidden in collapsed
+    content, deep directories, source-code-only comments or any place that is
+    effectively invisible.
+
+3.3 No endorsement, warranty or involvement of the original author may be implied
+    without the Copyright Holder's written consent.
+
+3.4 A Derivative Work may be released under any licence, provided that it imposes
+    no terms restricting others from exercising rights in the original Work as
+    permitted by this Licence.
+
+四、商业使用 / 4. Commercial Use
+
+4.1 任何商业性使用均须事先取得著作权人的书面许可。请通过第十条所列联系方式与
+    著作权人沟通，说明使用主体、使用方式、范围与期限，双方另行签订书面协议。
+
+4.2 未取得书面许可的商业性使用，不构成本协议授予的许可范围，属于侵犯著作权
+    的行为，著作权人保留追究法律责任的权利。
+
+4.3 著作权人有权就商业授权收取费用或设定条件，也有权拒绝授权。
+
+4.4 判断是否属于商业性使用存疑时，应先行书面咨询并取得确认，不得在未确认前
+    径行使用。
+
+4.1 Any Commercial Use requires the prior written permission of the Copyright
+    Holder. Please contact the Copyright Holder at the address in Clause 10,
+    stating the user, the manner, scope and term of use; a separate written
+    agreement shall be concluded.
+
+4.2 Commercial Use without written permission is outside the scope of the licence
+    granted by this Licence and constitutes copyright infringement; the Copyright
+    Holder reserves all rights to pursue legal remedies.
+
+4.3 The Copyright Holder may charge a fee or set conditions for commercial
+    licensing, and may also refuse to license.
+
+4.4 Where it is doubtful whether a use is commercial, written enquiry and
+    confirmation must be obtained beforehand; the use must not proceed before
+    such confirmation.
+
+五、保留权利 / 5. Reservation of Rights
+
+5.1 本协议仅授予第二条明确列举的权利。未明确授予的权利，包括但不限于商标权、
+    专利权、外观设计权、署名权以外的著作人身权，均由著作权人保留。
+
+5.2 本协议不授予使用著作权人姓名、商号、商标、标识进行商业宣传的权利，第三条
+    要求的署名除外。
+
+5.1 This Licence grants only the rights expressly enumerated in Clause 2. All rights
+    not expressly granted, including without limitation trademark rights, patent
+    rights, design rights and moral rights other than attribution, are reserved by
+    the Copyright Holder.
+
+5.2 This Licence grants no right to use the Copyright Holder's name, trade name,
+    trademark or logo for commercial promotion, except for the attribution
+    required by Clause 3.
+
+六、第三方内容 / 6. Third-Party Materials
+
+本协议仅适用于著作权人本人享有著作权的部分。本作品中如包含第三方素材、依赖库
+或依据其他许可发布的内容，该部分仍受其原有许可约束，本协议不改变、不覆盖、
+也不取代该等许可。使用者应自行核对该等许可的合规性。
+
+This Licence applies only to the parts in which the Copyright Holder owns the
+copyright. Where the Work contains third-party materials, dependencies or content
+released under other licences, those parts remain governed by their original
+licences; this Licence does not alter, override or replace them. Users must verify
+compliance with such licences themselves.
+
+七、免责声明 / 7. Disclaimer of Warranty
+
+本作品按"现状"提供，不附带任何明示或默示的担保，包括但不限于适销性、特定用途
+适用性、不侵权、无错误、无病毒、结果准确性的担保。使用本作品的全部风险由使用者
+自行承担。
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE, NON-INFRINGEMENT, ABSENCE OF ERRORS OR VIRUSES, AND ACCURACY
+OF RESULTS. THE ENTIRE RISK AS TO THE USE OF THE WORK RESTS WITH THE USER.
+
+八、责任限制 / 8. Limitation of Liability
+
+在法律允许的最大范围内，著作权人不对因使用或无法使用本作品而产生的任何直接、
+间接、偶然、特殊、惩罚性或后果性损害承担责任，包括但不限于利润损失、数据丢失、
+业务中断、商誉损害，无论基于合同、侵权或其他理论，即使已被告知该等损害的可能
+性。
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE COPYRIGHT HOLDER SHALL NOT BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, PUNITIVE OR CONSEQUENTIAL DAMAGES
+ARISING OUT OF OR IN CONNECTION WITH THE USE OR INABILITY TO USE THE WORK,
+INCLUDING BUT NOT LIMITED TO LOSS OF PROFITS, LOSS OF DATA, BUSINESS INTERRUPTION
+OR LOSS OF GOODWILL, WHETHER IN CONTRACT, TORT OR OTHERWISE, EVEN IF ADVISED OF
+THE POSSIBILITY OF SUCH DAMAGES.
+
+九、期限与终止 / 9. Term and Termination
+
+9.1 本协议自使用者遵守其条款时自动生效，长期有效。
+9.2 使用者违反本协议任一实质性条款（特别是第三条、第四条）时，其依本协议取得
+    的授权自动终止，无需另行通知。
+9.3 授权终止后，使用者应立即停止使用并删除或下架本作品及衍生作品；已依本协议
+    合法完成的分发，其下游接收者若仍完全遵守本协议，其授权不受影响。
+9.4 授权终止不影响著作权人就已经发生的侵权行为主张权利。
+
+9.1 This Licence becomes effective automatically upon a user's compliance with its
+    terms and continues for the duration of the copyright.
+9.2 If a user breaches any material term of this Licence (in particular Clause 3 or
+    Clause 4), the rights granted to that user terminate automatically without
+    further notice.
+9.3 Upon termination the user must immediately cease use and delete or withdraw
+    the Work and Derivative Works; distributions lawfully completed under this
+    Licence remain valid for downstream recipients who continue to comply fully
+    with this Licence.
+9.4 Termination does not affect the Copyright Holder's right to claim against
+    infringements that have already occurred.
+
+十、其他条款 / 10. Miscellaneous
+
+10.1 本协议以中英文双语写成，两种文本具有同等效力；如文义存在歧义，以中文文本
+     为准。
+10.2 本协议构成双方就许可事项的完整约定，取代此前有关的口头或书面意思表示。
+10.3 本协议任一条款被认定无效或不可执行，不影响其余条款的效力；该条款应在最接近
+     其原意的范围内予以调整适用。
+10.4 本协议适用中华人民共和国法律（不含港澳台地区法律）。因本协议产生的争议，
+     双方应友好协商；协商不成的，提交著作权人住所地有管辖权的人民法院诉讼解决。
+10.5 著作权人可在后续版本中调整本协议条款，调整不影响已依旧版本合法取得的权利。
+
+10.1 This Licence is written in Chinese and English, both texts being equally
+     authentic; in case of ambiguity, the Chinese text prevails.
+10.2 This Licence constitutes the entire agreement between the parties on the
+     subject matter of licensing and supersedes prior oral or written
+     representations.
+10.3 If any provision is held invalid or unenforceable, the remaining provisions
+     remain in effect, and the provision shall be applied to the fullest extent
+     closest to its original intent.
+10.4 This Licence is governed by the laws of the People's Republic of China
+     (excluding the laws of Hong Kong, Macao and Taiwan). Disputes shall be
+     resolved through friendly negotiation; failing that, by litigation before the
+     competent people's court at the Copyright Holder's domicile.
+10.5 The Copyright Holder may revise the terms in later versions; such revision
+     does not affect rights lawfully acquired under earlier versions.
+
+────────────────────────────────────────────────────────
+
+联系方式 / Contact
+
+著作权人 Copyright Holder: 丁金炜（Ding Jinwei）
+电子邮箱 E-mail: [1017702456@qq.com]
+
+商业授权、合作洽谈、侵权举报等事宜，请通过上述方式联系。
+For commercial licensing, collaboration, or infringement reports, please use the
+contact details above.
+
+────────────────────────────────────────────────────────
+
+Copyright (c) 2026 丁金炜（Ding Jinwei）
+All rights reserved except as expressly granted above.
+除本协议明确授予的权利外，保留一切权利。
